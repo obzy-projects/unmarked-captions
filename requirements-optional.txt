@@ -1,0 +1,7 @@
+# The app itself needs nothing beyond Python 3.9+ stdlib and ffmpeg.
+# Install ONE of these for automatic local transcription:
+faster-whisper>=1.0
+# faster-whisper 1.2.1 breaks with PyAV 19+ (av.open metadata_errors kwarg
+# was removed) — verified live 2026-12-22. Keep av below 19 until upstream fixes it.
+av<19
+# openai-whisper>=20231117
